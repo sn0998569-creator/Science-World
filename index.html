@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d20">
+  <meta name="description" content="Science World — discover, experiment, play and explore the universe.">
+  <title>Science World — Curiosity, Unlocked</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/quiz.js"></script>
+  <script defer src="js/lab.js"></script>
+  <script defer src="js/planets.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Science World home"><span class="brand-mark">✦</span><span>science<span class="brand-light">world</span><small>LEARN • EXPLORE • DISCOVER</small></span></a>
+  <button class="icon-btn mobile-menu" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="mainNav" aria-label="Main navigation">
+    <a href="#subjects" data-i18n="navSubjects">Subjects</a><a href="#library" data-i18n="navLibrary">Library</a><a href="#lab" data-i18n="navLab">Virtual Lab</a><a href="#quiz" data-i18n="navQuiz">Quiz</a><a href="#games" data-i18n="navGames">Games</a><a href="#space" data-i18n="navSpace">Space</a><a href="#dashboard" data-i18n="navDashboard">My progress</a>
+  </nav>
+  <div class="top-actions"><button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">☼</button><button class="lang-btn" id="langToggle">عربي</button><a class="nav-cta" href="#library" data-i18n="startLearning">Start learning <span>↗</span></a></div>
+</header>
+<main>
+<section class="hero section-wrap" id="home">
+  <div class="hero-copy"><div class="eyebrow"><span class="pulse"></span><span data-i18n="heroEyebrow">YOUR UNIVERSE OF DISCOVERY</span></div>
+    <h1 data-i18n="heroTitle">Big questions.<br><span class="gradient-text">Brilliant discoveries.</span></h1>
+    <p class="hero-lead" data-i18n="heroText">Science is not just a subject. It’s an adventure waiting to happen. Explore ideas, test your thinking, and see the world differently.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#subjects" data-i18n="exploreSubjects">Explore subjects <span>→</span></a><a class="btn btn-ghost" href="#lab"><span class="play-icon">▶</span><span data-i18n="enterLab">Enter the virtual lab</span></a></div>
+    <div class="hero-proof"><div class="avatar-stack"><i>⚛</i><i>🧬</i><i>🚀</i></div><span><b>4</b> <span data-i18n="learningWorlds">learning worlds to explore</span></span><span class="proof-divider"></span><span>✦ <b data-i18n="alwaysCurious">Always curious</b></span></div>
+  </div>
+  <div class="hero-art" aria-label="Illustration of a glowing atom and orbiting particles">
+    <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="core"><span>⚛</span></div><i class="particle p1"></i><i class="particle p2"></i><i class="particle p3"></i><i class="particle p4"></i><div class="art-label label-top">THE POWER OF <b>CURIOSITY</b></div><div class="art-label label-bottom"><span>✦</span> Explore the unknown</div><div class="mini-card"><span class="mini-icon">✧</span><span><b>∞</b><small>THINGS TO DISCOVER</small></span></div>
+  </div>
+  <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 06</span></div>
+</section>
+<section class="stats section-wrap">
+  <div><strong data-count="4">4</strong><span data-i18n="statSubjects">Science subjects</span></div><div><strong data-count="12">12+</strong><span data-i18n="statLessons">Bite-sized lessons</span></div><div><strong data-count="3">3</strong><span data-i18n="statLabs">Virtual lab activities</span></div><div><strong>∞</strong><span data-i18n="statCuriosity">Curiosity encouraged</span></div>
+</section>
+<section class="section-wrap section-block" id="subjects">
+  <div class="section-heading"><div><span class="eyebrow">01 — THE KNOWLEDGE UNIVERSE</span><h2 data-i18n="subjectsTitle">Choose your <span class="gradient-text">adventure.</span></h2><p data-i18n="subjectsSub">Four fascinating worlds. Countless connections.</p></div><a class="text-link" href="#library" data-i18n="allLessons">Browse all lessons ↗</a></div>
+  <div class="subject-grid">
+    <article class="subject-card physics"><div class="subject-top"><span class="subject-symbol">⚛</span><span class="subject-count">03 LESSONS</span></div><h3 data-i18n="physics">Physics</h3><p data-i18n="physicsDesc">Uncover the rules behind motion, energy, light and the forces shaping our universe.</p><a href="#library" class="subject-link" data-subject-link="Physics" data-i18n="exploreTopic">Explore topic <span>↗</span></a><div class="subject-art">∿</div></article>
+    <article class="subject-card chemistry"><div class="subject-top"><span class="subject-symbol">⚗</span><span class="subject-count">03 LESSONS</span></div><h3 data-i18n="chemistry">Chemistry</h3><p data-i18n="chemDesc">Meet atoms, explore reactions and discover the materials that make up everything.</p><a href="#library" class="subject-link" data-subject-link="Chemistry" data-i18n="exploreTopic">Explore topic <span>↗</span></a><div class="subject-art">⚗</div></article>
+    <article class="subject-card biology"><div class="subject-top"><span class="subject-symbol">🧬</span><span class="subject-count">03 LESSONS</span></div><h3 data-i18n="biology">Biology</h3><p data-i18n="bioDesc">Journey into living systems, from tiny cells to the incredible human body.</p><a href="#library" class="subject-link" data-subject-link="Biology" data-i18n="exploreTopic">Explore topic <span>↗</span></a><div class="subject-art">❋</div></article>
+    <article class="subject-card astronomy"><div class="subject-top"><span class="subject-symbol">🪐</span><span class="subject-count">03 LESSONS</span></div><h3 data-i18n="astronomy">Astronomy</h3><p data-i18n="astroDesc">Travel across the solar system and look out toward distant galaxies.</p><a href="#library" class="subject-link" data-subject-link="Astronomy" data-i18n="exploreTopic">Explore topic <span>↗</span></a><div class="subject-art">✧</div></article>
+  </div>
+</section>
+<section class="section-wrap section-block" id="library">
+ <div class="section-heading"><div><span class="eyebrow">02 — THE LEARNING LIBRARY</span><h2 data-i18n="libraryTitle">Knowledge, <span class="gradient-text">made clear.</span></h2><p data-i18n="librarySub">Short, visual lessons that turn complex ideas into “aha!” moments.</p></div><span class="pill">✦ 12+ DISCOVERIES</span></div>
+ <div class="library-tools"><label class="search-box"><span>⌕</span><input id="lessonSearch" type="search" placeholder="Search science lessons..." aria-label="Search lessons"></label><div class="filter-row" id="subjectFilters"><button class="filter-chip active" data-filter="All">All topics</button><button class="filter-chip" data-filter="Physics">Physics</button><button class="filter-chip" data-filter="Chemistry">Chemistry</button><button class="filter-chip" data-filter="Biology">Biology</button><button class="filter-chip" data-filter="Astronomy">Astronomy</button></div></div>
+ <div class="lesson-grid" id="lessonGrid" aria-live="polite"></div><p class="empty-state" id="emptyLessons" hidden>No lessons match your search. Try another keyword or topic.</p>
+</section>
+<section class="lab-section section-block" id="lab"><div class="section-wrap">
+ <div class="section-heading"><div><span class="eyebrow">03 — LEARN BY DOING</span><h2 data-i18n="labTitle">Welcome to the <span class="gradient-text">virtual lab.</span></h2><p data-i18n="labSub">Explore scientific principles through safe, interactive models.</p></div><span class="pill pill-cyan">SIMULATED • SAFE • CURIOUS</span></div>
+ <div class="lab-tabs" role="tablist"><button class="lab-tab active" data-lab="color" role="tab" aria-selected="true">🎨 Color mixer</button><button class="lab-tab" data-lab="density" role="tab" aria-selected="false">💧 Density explorer</button><button class="lab-tab" data-lab="circuit" role="tab" aria-selected="false">💡 Simple circuit</button></div>
+ <div class="lab-panel" id="labPanel"></div><p class="disclaimer">ⓘ These are educational simulations, not physical experiments. No real materials or electrical components are involved.</p>
+</div></section>
+<section class="section-wrap section-block" id="quiz">
+ <div class="section-heading"><div><span class="eyebrow">04 — TEST YOUR THINKING</span><h2 data-i18n="quizTitle">A little challenge. <span class="gradient-text">A lot of learning.</span></h2><p data-i18n="quizSub">Choose a topic and difficulty, then see what you know.</p></div><span class="pill">🏆 EARN POINTS</span></div>
+ <div class="quiz-shell" id="quizApp"></div>
+</section>
+<section class="games-section section-block" id="games"><div class="section-wrap">
+ <div class="section-heading"><div><span class="eyebrow">05 — PLAY WITH PURPOSE</span><h2 data-i18n="gamesTitle">Game on, <span class="gradient-text">scientist.</span></h2><p data-i18n="gamesSub">Playful challenges. Serious brain power.</p></div></div>
+ <div class="games-grid">
+  <article class="game-card"><div class="game-icon truefalse">✓?</div><div class="game-meta">GAME 01 · QUICK FIRE</div><h3>Fact or fiction?</h3><p>Can you spot the science truth? Answer a rapid round of surprising statements.</p><div id="tfGame" class="game-play"></div></article>
+  <article class="game-card"><div class="game-icon match">⟷</div><div class="game-meta">GAME 02 · MAKE CONNECTIONS</div><h3>Match the science</h3><p>Pair each science term with its correct meaning. Find all three pairs.</p><div id="matchGame" class="game-play"></div></article>
+ </div>
+</div></section>
+<section class="section-wrap section-block space-section" id="space">
+ <div class="section-heading"><div><span class="eyebrow">06 — OUR COSMIC NEIGHBOURHOOD</span><h2 data-i18n="spaceTitle">A universe of <span class="gradient-text">wonder.</span></h2><p data-i18n="spaceSub">Select a planet and take a closer look at our solar system.</p></div><span class="pill">☼ SOLAR SYSTEM EXPLORER</span></div>
+ <div class="space-explorer"><div class="solar-system" id="solarSystem" aria-label="Interactive solar system"><div class="sun">☀</div><div class="planet-orbit o1"><button class="planet mercury" data-planet="Mercury" aria-label="Mercury"></button></div><div class="planet-orbit o2"><button class="planet venus" data-planet="Venus" aria-label="Venus"></button></div><div class="planet-orbit o3"><button class="planet earth" data-planet="Earth" aria-label="Earth"></button></div><div class="planet-orbit o4"><button class="planet mars" data-planet="Mars" aria-label="Mars"></button></div><div class="planet-orbit o5"><button class="planet jupiter" data-planet="Jupiter" aria-label="Jupiter"></button></div><div class="planet-orbit o6"><button class="planet saturn" data-planet="Saturn" aria-label="Saturn"></button></div><div class="planet-orbit o7"><button class="planet uranus" data-planet="Uranus" aria-label="Uranus"></button></div><div class="planet-orbit o8"><button class="planet neptune" data-planet="Neptune" aria-label="Neptune"></button></div></div><aside class="planet-info" id="planetInfo"><span class="eyebrow">PLANET PROFILE</span><div class="planet-big">🌍</div><h3>Earth</h3><p>Our home planet is the only world known to support life. Its liquid-water oceans cover most of the surface.</p><div class="planet-fact"><span>AVERAGE DISTANCE FROM SUN</span><b>149.6 million km</b></div><div class="planet-fact"><span>ONE ORBIT</span><b>365.25 Earth days</b></div></aside></div>
+</section>
+<section class="fact-section section-block"><div class="section-wrap fact-wrap"><div><span class="eyebrow">A DAILY DOSE OF WOW</span><h2 data-i18n="factTitle">Did you <span class="gradient-text">know?</span></h2><p data-i18n="factSub">Tiny facts. Giant perspective shifts.</p><div class="fact-card"><span class="fact-spark">✦</span><p id="dailyFact">A day on Venus is longer than its year.</p><button class="text-link" id="nextFact">Another fact ↗</button></div></div><div class="fact-art"><div class="fact-orbit"></div><div class="fact-planet">🪐</div><span class="fact-star s1">✦</span><span class="fact-star s2">✧</span><span class="fact-star s3">✦</span></div></div></section>
+<section class="section-wrap section-block" id="dashboard"><div class="section-heading"><div><span class="eyebrow">YOUR PERSONAL DISCOVERY LOG</span><h2 data-i18n="dashTitle">Look how far <span class="gradient-text">you’ve come.</span></h2><p data-i18n="dashSub">Every lesson, quiz and curious click adds up.</p></div><button class="btn btn-ghost btn-small" id="resetProgress">↻ Reset progress</button></div>
+ <div class="dashboard-grid"><div class="dash-card points-card"><span class="dash-label">TOTAL SCIENCE POINTS</span><strong id="totalPoints">0</strong><span class="points-caption">Keep exploring to earn more ✦</span><div class="points-decoration">✧</div></div><div class="dash-card"><span class="dash-label">LESSONS COMPLETED</span><strong id="completedCount">0 <small>/ 12</small></strong><div class="progress-track"><span id="lessonProgress"></span></div><span class="dash-foot" id="lessonProgressText">0% of lessons explored</span></div><div class="dash-card"><span class="dash-label">QUIZ BEST SCORE</span><strong id="bestScore">—</strong><span class="dash-foot">Your personal best</span></div><div class="dash-card"><span class="dash-label">BOOKMARKED</span><strong id="savedCount">0</strong><span class="dash-foot">Lessons saved for later</span></div></div>
+ <div class="achievement-heading"><h3>Achievements</h3><span class="muted">Unlock badges as you learn</span></div><div class="badge-grid" id="achievementGrid"></div>
+</section>
+<section class="about-section section-block" id="about"><div class="section-wrap about-grid"><div><span class="eyebrow">OUR MISSION</span><h2>Curiosity is the <span class="gradient-text">beginning</span> of everything.</h2><p>Science World is a welcoming digital learning space built to make science understandable, interactive and joyful. We connect clear explanations with playful exploration so learners can ask better questions and build confidence.</p><div class="about-values"><span>✦ Explore freely</span><span>✦ Learn by doing</span><span>✦ Stay curious</span></div></div><div class="about-visual"><div class="about-globe">🌐</div><div class="orbit-text">IDEAS CONNECT EVERYTHING</div></div></div></section>
+<section class="section-wrap section-block contact-section" id="contact"><div class="section-heading"><div><span class="eyebrow">LET’S CONNECT</span><h2>Have a question? <span class="gradient-text">Reach out.</span></h2><p>Share feedback, a science question or an idea for a future lesson.</p></div></div><form id="contactForm" class="contact-form" novalidate><div class="form-row"><label>Your name<input id="contactName" required minlength="2" placeholder="Ada Lovelace"></label><label>Email address<input id="contactEmail" type="email" required placeholder="you@example.com"></label></div><label>Your message<textarea id="contactMessage" required minlength="10" rows="4" placeholder="I’m curious about..."></textarea></label><div class="form-bottom"><button class="btn btn-primary" type="submit">Validate message <span>→</span></button><span id="formFeedback" role="status" aria-live="polite">This demo validates your message locally. It does not send or store it.</span></div></form></section>
+</main>
+<footer class="footer"><div class="section-wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">✦</span><span>science<span class="brand-light">world</span><small>LEARN • EXPLORE • DISCOVER</small></span></a><p>Made for curious minds, everywhere. <span>© 2026 Science World</span></p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+</body></html>
